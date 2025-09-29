@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanskriti Thukral - Portfolio</title>
+
+    <!-- SEO -->
+    <meta name="description"
+        content="Portfolio of Sanskriti Thukral, a B.Tech CSE student passionate about web development, problem-solving, and technology.">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            background: #f9f9f9;
+            color: #333;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Skip link for accessibility */
+        .skip-link {
+            position: absolute;
+            left: -999px;
+            top: auto;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+        }
+
+        .skip-link:focus {
+            position: static;
+            width: auto;
+            height: auto;
+            padding: 0.5rem;
+            background: #ff9800;
+            color: white;
+            font-weight: bold;
+        }
+
+        header {
+            background: #222;
+            color: #fff;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header h1 {
+            font-size: 1.5rem;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1rem;
+        }
+
+        nav a {
+            color: #fff;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff9800;
+        }
+
+        main {
+            padding: 2rem;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        #hero {
+            text-align: center;
+            padding: 3rem 1rem;
+            background: linear-gradient(135deg, #ff9800, #ff5722);
+            color: white;
+            border-radius: 12px;
+        }
+
+        #hero h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        #about img {
+            width: 150px;
+            border-radius: 50%;
+            display: block;
+            margin: 1rem auto;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        #projects ul {
+            list-style: disc;
+            padding-left: 1.5rem;
+        }
+
+        #skills table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        #skills th,
+        #skills td {
+            border: 1px solid #ddd;
+            padding: 0.8rem;
+            text-align: left;
+        }
+
+        #skills th {
+            background: #ff9800;
+            color: white;
+        }
+
+        form {
+            display: grid;
+            gap: 1rem;
+            max-width: 500px;
+            margin: auto;
+        }
+
+        form input,
+        form textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 1rem;
+        }
+
+        form button {
+            padding: 0.8rem;
+            background: #ff9800;
+            border: none;
+            border-radius: 6px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        form button:hover {
+            background: #e68900;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background: #222;
+            color: white;
+            margin-top: 2rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <h1>Sanskriti Thukral</h1>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section id="hero">
+            <h2>Welcome to My Portfolio</h2>
+            <p>Hello! I am Sanskriti Thukral, a first-year B.Tech CSE student.</p>
+            <p>I am passionate about web development, problem solving, and exploring new technologies.</p>
+        </section>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="C:\Users\DELL\OneDrive\Pictures\sans profile.jpg" alt="Sanskriti Thukral">
+            <p>
+                I am Sanskriti Thukral, currently pursuing my B.Tech in Computer Science and Engineering.
+                I enjoy building simple and creative web projects while learning new programming skills.
+                My aim is to grow as a developer and contribute to innovative solutions in technology.
+            </p>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+            <ul>
+                <li><strong>Portfolio Website:</strong> A one-page personal website showcasing my bio, skills, and
+                    contact information.</li>
+                <li><strong>Basic Calculator:</strong> A simple calculator built using HTML, CSS, and JavaScript.</li>
+                <li><strong>Birthday Card:</strong> A digital greeting card webpage with animations and styling using
+                    CSS.</li>
+                <li><strong>College Timetable Page:</strong> A static webpage displaying a timetable layout for
+                    students.</li>
+            </ul>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">Skill</th>
+                        <th scope="col">Level</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HTML</td>
+                        <td>Beginner</td>
+                    </tr>
+                    <tr>
+                        <td>CSS</td>
+                        <td>Beginner</td>
+                    </tr>
+                    <tr>
+                        <td>JavaScript</td>
+                        <td>Learning</td>
+                    </tr>
+                    <tr>
+                        <td>C Programming</td>
+                        <td>Beginner</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p><strong>Phone:</strong> <a href="tel:+916367995896">+91 6367995896</a></p>
+            <p><strong>Email:</strong> <a href="mailto:"thukralsanskriti968@gmail.com">thukralsanskriti968@gmail.com</a></p>
+            <form action="#" method="POST">
+                <div>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                </div>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+                <div>
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Enter your message" required></textarea>
+                </div>
+                <div>
+                    <button type="submit">Send</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Sanskriti Thukral. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
